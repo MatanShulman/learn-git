@@ -29,7 +29,6 @@ evidence.
 1. Copy an existing task file and give it the next free id (`t009.md`, …).
 2. Fill in the goal, scope, out of scope and acceptance criteria **before** any code.
 3. Add a row to the table above.
-4. Add a row to the table above.
 
 ---
 
